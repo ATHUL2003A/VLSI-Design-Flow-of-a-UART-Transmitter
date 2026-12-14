@@ -28,7 +28,7 @@ report_checks -path_delay max -digits 4 -fields [list capacitance, slew, input_p
 report_checks -path_delay min -digits 4 -fields [list capacitance, slew, input_pins, nets, fanout]
 exit
 
-#SDF also called standard delay format,do dynamic timing analysis,generated after postlayout sta using spef file 
+#SDF also called standard delay format,do dynamic timing analysis,generated after postlayout sta using spef file+sdc_netlist+lib file 
 report_annotated_check
 read_sdf example1.sdf #sdf file generated from sta analysis tool .It annotates unannotated setup,hold time arcs and realistic timing analysis given in short time
 report_annotated_check
